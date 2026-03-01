@@ -1,0 +1,10 @@
+BUGS
+====
+
+- Output is unreliable for large number results of a calculation.
+- No way to begin an expression with a unary -, or + in the user interface. Workaround:
+  enter '0 - number', to get a negative number.
+- Performing a sequence of 8 or more square then square root functions causes the program to behave erratically.
+- Text field on the UI doesn't scroll to the left correctly when filled with characters. This is a Nextion hardware bug.
+- Entering a long expression such as '1+2+3+4' then pressing '=' occasionally generates an error. 
+- Pressing '%' expecting the percentage calculation of the result of an expression doesn't work.

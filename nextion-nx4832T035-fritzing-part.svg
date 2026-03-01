@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   sodipodi:docname="nextion-nx4832T035-fritzing-part.svg"
+   inkscape:version="1.0 (4035a4fb49, 2020-05-01)"
+   id="svg1004"
+   version="1.1"
+   viewBox="0 0 54 99"
+   height="99mm"
+   width="54mm">
+  <defs
+     id="defs998" />
+  <sodipodi:namedview
+     inkscape:window-maximized="1"
+     inkscape:window-y="-9"
+     inkscape:window-x="-9"
+     inkscape:window-height="1001"
+     inkscape:window-width="1920"
+     showgrid="true"
+     inkscape:document-rotation="0"
+     inkscape:current-layer="layer1"
+     inkscape:document-units="mm"
+     inkscape:cy="201.23706"
+     inkscape:cx="246.6458"
+     inkscape:zoom="1.979899"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base">
+    <inkscape:grid
+       opacity="0.1254902"
+       color="#3fa8ff"
+       spacingy="0.1"
+       spacingx="0.1"
+       empspacing="5"
+       units="mm"
+       id="grid1006"
+       type="xygrid" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata1001">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Layer 1">
+    <path
+       d="m 0.99822978,-1.3066188e-4 c -0.5528892,0 -0.99838932025,0.44498153188 -0.99838932025,0.99787074188 V 98.002154 c 0,0.552892 0.44550012025,0.997873 0.99838932025,0.997873 H 53.001774 c 0.552889,0 0.998389,-0.444981 0.998389,-0.997873 V 0.99774008 c -3e-6,-0.55288921 -0.4455,-0.99787074188 -0.998389,-0.99787074188 z M 51.067008,0.9217782 a 2.25,2.5 0 0 1 5.29e-4,0 2.25,2.5 0 0 1 2.249993,2.5001034 2.25,2.5 0 0 1 -2.249993,2.5001061 2.25,2.5 0 0 1 -2.249993,-2.5001061 2.25,2.5 0 0 1 2.249477,-2.5001034 z M 2.958316,1.0556177 a 2.25,2.5 0 0 1 5.292e-4,0 A 2.25,2.5 0 0 1 5.2088354,3.5557238 2.25,2.5 0 0 1 2.9588452,6.0553139 2.25,2.5 0 0 1 0.70885235,3.5557238 2.25,2.5 0 0 1 2.9583266,1.0556177 Z M 50.75023,93.193664 a 2.25,2.5 0 0 1 2.249993,2.500104 2.25,2.5 0 0 1 -2.249993,2.500106 2.25,2.5 0 0 1 -2.24999,-2.500106 2.25,2.5 0 0 1 2.24999,-2.500104 z m -47.8053495,0.05891 a 2.25,2.5 0 0 1 5.291e-4,0 2.25,2.5 0 0 1 2.2499929,2.500106 2.25,2.5 0 0 1 -2.2499929,2.49959 2.25,2.5 0 0 1 -2.24999015,-2.49959 2.25,2.5 0 0 1 2.24947425,-2.500106 z"
+       style="fill:#0000a7;fill-opacity:1;stroke:none;stroke-width:0.831702;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1008" />
+    <g
+       transform="rotate(90,47.065562,37.95805)"
+       id="g1110">
+      <g
+         id="g1055">
+        <circle
+           r="2"
+           cy="50"
+           cx="12"
+           id="path1049"
+           style="fill:#d2d2d4;fill-opacity:1;stroke:none;stroke-width:1.36499;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <circle
+           r="1"
+           cy="50.016731"
+           cx="12.025777"
+           id="path1051"
+           style="fill:#917c6f;fill-opacity:1;stroke:none;stroke-width:1.365;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+      <g
+         id="g1055-8"
+         transform="translate(-0.12911321,6.1517198)">
+        <circle
+           style="fill:#d2d2d4;fill-opacity:1;stroke:none;stroke-width:1.36499;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="path1049-4"
+           cx="12"
+           cy="50"
+           r="2" />
+        <circle
+           style="fill:#917c6f;fill-opacity:1;stroke:none;stroke-width:1.365;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="path1051-8"
+           cx="12.025777"
+           cy="50.016731"
+           r="1" />
+      </g>
+      <g
+         id="g1055-3"
+         transform="translate(-0.01808573,12.142677)">
+        <circle
+           style="fill:#d2d2d4;fill-opacity:1;stroke:none;stroke-width:1.36499;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="path1049-7"
+           cx="12"
+           cy="50"
+           r="2" />
+        <circle
+           style="fill:#917c6f;fill-opacity:1;stroke:none;stroke-width:1.365;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="path1051-5"
+           cx="12.025777"
+           cy="50.016731"
+           r="1" />
+      </g>
+      <g
+         id="g1055-6"
+         transform="translate(0.12007049,18.133634)">
+        <circle
+           style="fill:#d2d2d4;fill-opacity:1;stroke:none;stroke-width:1.36499;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="path1049-72"
+           cx="12"
+           cy="50"
+           r="2" />
+        <circle
+           style="fill:#917c6f;fill-opacity:1;stroke:none;stroke-width:1.365;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="path1051-3"
+           cx="12.025777"
+           cy="50.016731"
+           r="1" />
+      </g>
+    </g>
+    <rect
+       ry="2.1945121"
+       y="8"
+       x="0"
+       height="84.658333"
+       width="54"
+       id="rect1112"
+       style="fill:#ffeeaa;fill-opacity:1;stroke:none;stroke-width:2.25169;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text1116"
+       y="7.5875015"
+       x="32.412495"
+       style="font-size:12.9389px;line-height:1.25;font-family:'OCR A Extended';-inkscape-font-specification:'OCR A Extended';fill:#ffffff;fill-opacity:1;stroke-width:0.264583"
+       xml:space="preserve"><tspan
+         style="font-size:8.82222px;fill:#ffffff;fill-opacity:1;stroke-width:0.264583"
+         y="7.5875015"
+         x="32.412495"
+         id="tspan1114"
+         sodipodi:role="line">+5V</tspan></text>
+    <text
+       id="text1120"
+       y="7.3363495"
+       x="27.331821"
+       style="font-size:4.9389px;line-height:1.25;font-family:'OCR A Extended';-inkscape-font-specification:'OCR A Extended';stroke-width:0.264583"
+       xml:space="preserve"><tspan
+         style="font-size:8.82222px;fill:#ffffff;stroke-width:0.264583"
+         y="7.3363495"
+         x="27.331821"
+         id="tspan1118"
+         sodipodi:role="line">TX</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12.9389px;line-height:1.25;font-family:'OCR A Extended';-inkscape-font-specification:'OCR A Extended';stroke-width:0.264583"
+       x="21.340866"
+       y="7.3137436"
+       id="text1120-3"><tspan
+         sodipodi:role="line"
+         id="tspan1118-4"
+         x="21.340866"
+         y="7.3137436"
+         style="font-size:8.82223px;fill:#ffffff;stroke-width:0.264583">RX</tspan></text>
+    <text
+       id="text1120-3-5"
+       y="7.3137436"
+       x="14.345024"
+       style="font-size:12.9389px;line-height:1.25;font-family:'OCR A Extended';-inkscape-font-specification:'OCR A Extended';stroke-width:0.264583"
+       xml:space="preserve"><tspan
+         style="font-size:8.82223px;fill:#ffffff;stroke-width:0.264583"
+         y="7.3137436"
+         x="14.345024"
+         id="tspan1118-4-8"
+         sodipodi:role="line">GND</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12.9389px;line-height:1.25;font-family:'OCR A Extended';-inkscape-font-specification:'OCR A Extended';stroke-width:0.264583"
+       x="12.224953"
+       y="97.046478"
+       id="text1120-3-5-8"><tspan
+         sodipodi:role="line"
+         id="tspan1118-4-8-8"
+         x="12.224953"
+         y="97.046478"
+         style="font-size:8.82223px;fill:#ffffff;stroke-width:0.264583">Nextion NX4832T035</tspan></text>
+  </g>
+</svg>
